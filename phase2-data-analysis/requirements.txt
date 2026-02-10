@@ -1,0 +1,23 @@
+# 第二阶段：数据分析依赖
+
+# 核心数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 数据可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Jupyter Notebook（强烈推荐用于数据分析）
+jupyter>=1.0.0
+ipython>=8.12.0
+notebook>=6.5.0
+
+# 数据读取增强
+openpyxl>=3.1.0    # Excel 读写
+xlrd>=2.0.0        # 旧版 Excel 支持
+
+# 工具库
+tqdm>=4.65.0       # 进度条
+faker>=19.0.0      # 生成测试数据
